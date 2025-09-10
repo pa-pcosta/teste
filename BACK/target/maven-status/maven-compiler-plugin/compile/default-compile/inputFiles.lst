@@ -1,0 +1,15 @@
+/home/pedro.costa@PALMED/CODE/IFG/POO2/projeto-final-POO2/src/main/java/br/edu/ifgoias/academico/AcademicoApplication.java
+/home/pedro.costa@PALMED/CODE/IFG/POO2/projeto-final-POO2/src/main/java/br/edu/ifgoias/academico/entities/Aluno.java
+/home/pedro.costa@PALMED/CODE/IFG/POO2/projeto-final-POO2/src/main/java/br/edu/ifgoias/academico/dto/PageDTO.java
+/home/pedro.costa@PALMED/CODE/IFG/POO2/projeto-final-POO2/src/main/java/br/edu/ifgoias/academico/dto/CursoDTO.java
+/home/pedro.costa@PALMED/CODE/IFG/POO2/projeto-final-POO2/src/main/java/br/edu/ifgoias/academico/services/AlunoService.java
+/home/pedro.costa@PALMED/CODE/IFG/POO2/projeto-final-POO2/src/main/java/br/edu/ifgoias/academico/repositories/AlunoRepository.java
+/home/pedro.costa@PALMED/CODE/IFG/POO2/projeto-final-POO2/src/main/java/br/edu/ifgoias/academico/config/Config.java
+/home/pedro.costa@PALMED/CODE/IFG/POO2/projeto-final-POO2/src/main/java/br/edu/ifgoias/academico/entities/Curso.java
+/home/pedro.costa@PALMED/CODE/IFG/POO2/projeto-final-POO2/src/main/java/br/edu/ifgoias/academico/resources/AlunoResource.java
+/home/pedro.costa@PALMED/CODE/IFG/POO2/projeto-final-POO2/src/main/java/br/edu/ifgoias/academico/services/CursoService.java
+/home/pedro.costa@PALMED/CODE/IFG/POO2/projeto-final-POO2/src/main/java/br/edu/ifgoias/academico/resources/CursoResource.java
+/home/pedro.costa@PALMED/CODE/IFG/POO2/projeto-final-POO2/src/main/java/br/edu/ifgoias/academico/repositories/CursoRepository.java
+/home/pedro.costa@PALMED/CODE/IFG/POO2/projeto-final-POO2/src/main/java/br/edu/ifgoias/academico/dto/AlunoMapper.java
+/home/pedro.costa@PALMED/CODE/IFG/POO2/projeto-final-POO2/src/main/java/br/edu/ifgoias/academico/dto/CursoMapper.java
+/home/pedro.costa@PALMED/CODE/IFG/POO2/projeto-final-POO2/src/main/java/br/edu/ifgoias/academico/dto/AlunoDTO.java
